@@ -1,6 +1,8 @@
-# PowerSynth Web Wiki
+# PowerSynth Web Front-end Wiki
 
-Welcome to the wiki for PowerSynth Web! PowerSynth Web is a web version of the GUI for PowerSynth, an electronic design automation (EDA) tool that can synthesize and optimize multi-chip power module (MCPM) layouts.
+Welcome to the wiki for PowerSynth Web Front-end! PowerSynth Web is a web version of the GUI for PowerSynth, an electronic design automation (EDA) tool that can synthesize and optimize multi-chip power module (MCPM) layouts.
+
+This wiki specifically focuses on the front-end of PowerSynth Web, which includes the user interface (UI) and client-side functionality.
 
 ## About PowerSynth Web
 
@@ -10,6 +12,6 @@ PowerSynth Web was developed to provide an alternative to the Windows-only GUI f
 
 - [Getting Started](getting-started.md)
 - [Installation](installation.md)
-- [User Guide](user-guide.md)
-- [API Reference](api-reference.md)
+- [User Interface](user-interface.md)
+- [Client-side Functionality](client-side-functionality.md)
 - [FAQ](faq.md)
